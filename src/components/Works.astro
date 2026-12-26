@@ -12,7 +12,7 @@ const layoutClasses = [
 
 <Section id="works" number="03" eyebrow="制作物" title="WORKS" numberPosition="center">
   <div class="mb-10 flex flex-wrap items-end justify-between gap-2">
-    <p class="max-w-2xl text-sm leading-relaxed text-[--color-mute] md:text-base">
+    <p class="max-w-2xl text-sm leading-relaxed text-mute md:text-base">
       個人開発で取り組んだ Web アプリケーション。すべて企画・設計・実装・運用を一人で担当。
     </p>
     <span
@@ -27,11 +27,11 @@ const layoutClasses = [
     {
       WORKS.map((w, i) => (
         <article
-          class={`group relative overflow-hidden brutal-border bg-[--color-paper] ${layoutClasses[i] ?? 'md:col-span-6'}`}
+          class={`group relative overflow-hidden brutal-border bg-paper ${layoutClasses[i] ?? 'md:col-span-6'}`}
         >
-          <div class="absolute inset-0 z-0 translate-y-full bg-[--color-ink] transition-transform duration-300 ease-in-out group-hover:translate-y-0" />
+          <div class="absolute inset-0 z-0 translate-y-full bg-ink transition-transform duration-300 ease-in-out group-hover:translate-y-0" />
 
-          <div class="relative z-10 flex h-full flex-col p-7 group-hover:text-[--color-paper] md:p-8">
+          <div class="relative z-10 flex h-full flex-col p-7 group-hover:text-paper md:p-8">
             <div class="mb-5 flex items-center gap-3">
               <span
                 class="text-xs font-bold tracking-widest opacity-60"
@@ -70,7 +70,7 @@ const layoutClasses = [
                   href={w.repo}
                   target="_blank"
                   rel="noopener"
-                  class="border-2 border-current px-3 py-1.5 text-xs font-bold hover:bg-current hover:text-[--color-ink] group-hover:hover:text-[--color-paper] group-hover:hover:bg-[--color-paper]"
+                  class="border-2 border-current px-3 py-1.5 text-xs font-bold hover:bg-current hover:text-ink group-hover:hover:text-ink group-hover:hover:bg-paper"
                   style="font-family: var(--font-mono);"
                 >
                   GITHUB ↗
@@ -80,7 +80,7 @@ const layoutClasses = [
                     href={w.demo}
                     target="_blank"
                     rel="noopener"
-                    class="border-2 border-current px-3 py-1.5 text-xs font-bold hover:bg-current hover:text-[--color-ink] group-hover:hover:text-[--color-paper] group-hover:hover:bg-[--color-paper]"
+                    class="border-2 border-current px-3 py-1.5 text-xs font-bold hover:bg-current hover:text-ink group-hover:hover:text-ink group-hover:hover:bg-paper"
                     style="font-family: var(--font-mono);"
                   >
                     VISIT ↗

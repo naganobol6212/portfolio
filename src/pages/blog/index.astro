@@ -33,12 +33,12 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft)).sort(
       posts.length === 0 ? (
         <p class="brutal-border p-8 text-sm font-bold">まだ記事がありません。</p>
       ) : (
-        <ul class="divide-y-[3px] divide-[--color-ink] brutal-border-t brutal-border-b">
+        <ul class="divide-y-[3px] divide-ink brutal-border-t brutal-border-b">
           {posts.map((post) => (
             <li>
               <a
                 href={`/blog/${post.id}`}
-                class="group flex flex-col gap-3 px-2 py-7 transition-none hover:bg-[--color-ink] hover:text-[--color-paper] md:flex-row md:items-baseline md:gap-8 md:px-4"
+                class="group flex flex-col gap-3 px-2 py-7 transition-none hover:bg-ink hover:text-paper md:flex-row md:items-baseline md:gap-8 md:px-4"
               >
                 <time
                   datetime={post.data.pubDate.toISOString()}
