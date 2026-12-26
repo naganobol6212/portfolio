@@ -12,7 +12,7 @@ const { Content } = await render(post);
 const { title, description, pubDate, updatedDate, tags } = post.data;
 ---
 
-<BaseLayout title={title} description={description} path={`/blog/${post.id}`}>
+<BaseLayout title={title} description={description} path={`/blog/${post.id}`} type="article">
   <article class="mx-auto max-w-3xl px-5 pt-16 pb-24 md:px-10 md:pt-24">
     <header class="mb-12 brutal-border-b pb-8">
       <div class="flex items-center gap-3">
@@ -38,14 +38,14 @@ const { title, description, pubDate, updatedDate, tags } = post.data;
       </div>
 
       <h1 class="display-mega mt-6 text-3xl md:text-5xl">{title}</h1>
-      <p class="mt-5 text-sm leading-relaxed text-[--color-mute] md:text-base">{description}</p>
+      <p class="mt-5 text-sm leading-relaxed text-mute md:text-base">{description}</p>
 
       {
         tags.length > 0 && (
           <ul class="mt-5 flex flex-wrap gap-2">
             {tags.map((tag) => (
               <li
-                class="border-2 border-[--color-ink] px-2 py-0.5 text-[11px] font-bold"
+                class="border-2 border-ink px-2 py-0.5 text-[11px] font-bold"
                 style="font-family: var(--font-mono);"
               >
                 #{tag}
@@ -63,7 +63,7 @@ const { title, description, pubDate, updatedDate, tags } = post.data;
     <footer class="mt-16 brutal-border-t pt-8">
       <a
         href="/blog"
-        class="inline-block border-2 border-[--color-ink] px-4 py-2 text-sm font-bold hover:bg-[--color-ink] hover:text-[--color-paper]"
+        class="inline-block border-2 border-ink px-4 py-2 text-sm font-bold hover:bg-ink hover:text-paper"
         style="font-family: var(--font-mono);"
       >
         ← JOURNAL

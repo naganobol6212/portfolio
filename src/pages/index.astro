@@ -23,7 +23,7 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
   <!-- 05. BLOG -->
   <section
     id="blog"
-    class="relative mx-auto max-w-7xl px-5 py-20 md:px-10 md:py-32"
+    class="relative mx-auto max-w-7xl scroll-mt-18 px-5 py-20 md:px-10 md:py-32"
   >
     <div
       class="section-bg-number left-1/2 -translate-x-1/2 -top-6 md:-top-10 text-[140px] md:text-[260px]"
@@ -49,11 +49,11 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
 
       <a
         href="/blog"
-        class="group relative block brutal-border overflow-hidden bg-[--color-ink] text-[--color-paper] hover:bg-[--color-paper] hover:text-[--color-ink]"
+        class="group relative block brutal-border overflow-hidden bg-ink text-paper hover:bg-paper hover:text-ink"
       >
-        <div class="px-6 py-14 text-center md:py-24">
+        <div class="@container px-6 py-14 text-center md:py-24">
           <p
-            class="display-mega text-[14vw] leading-none md:text-[10vw]"
+            class="display-mega text-[9.5cqi] leading-none"
             style="font-family: var(--font-display);"
           >
             READ&nbsp;THE&nbsp;JOURNAL
@@ -69,12 +69,12 @@ const posts = (await getCollection('blog', ({ data }) => !data.draft))
 
       {
         posts.length > 0 && (
-          <ul class="mt-10 divide-y-[3px] divide-[--color-ink] brutal-border-t brutal-border-b">
+          <ul class="mt-10 divide-y-[3px] divide-ink brutal-border-t brutal-border-b">
             {posts.map((post) => (
               <li>
                 <a
                   href={`/blog/${post.id}`}
-                  class="flex flex-col gap-1 px-2 py-5 transition-none hover:bg-[--color-ink] hover:text-[--color-paper] md:flex-row md:items-baseline md:gap-6 md:px-4"
+                  class="flex flex-col gap-1 px-2 py-5 transition-none hover:bg-ink hover:text-paper md:flex-row md:items-baseline md:gap-6 md:px-4"
                 >
                   <time
                     datetime={post.data.pubDate.toISOString()}

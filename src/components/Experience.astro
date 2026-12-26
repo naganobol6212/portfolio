@@ -23,14 +23,14 @@ const rows = [
 ---
 
 <Section id="experience" number="02" eyebrow="経歴" title="EXPERIENCE" numberPosition="right">
-  <p class="mb-8 max-w-3xl text-sm leading-relaxed text-[--color-mute] md:text-base">
+  <p class="mb-8 max-w-3xl text-sm leading-relaxed text-mute md:text-base">
     バーテンダー / カスタマーサービス / エンジニア。業界は違えど、やっている事の本質構造は同じ。
-    <strong class="font-bold text-[--color-ink]">観る → 聴く → 本質を掘る → 解決を提案する。</strong>
+    <strong class="font-bold text-ink">観る → 聴く → 本質を掘る → 解決を提案する。</strong>
   </p>
 
-  <div class="brutal-border bg-[--color-paper]">
+  <div class="brutal-border bg-paper">
     <div
-      class="grid grid-cols-12 brutal-border-b bg-[--color-ink] px-5 py-4 text-xs font-bold uppercase tracking-widest text-[--color-paper] md:px-6"
+      class="grid grid-cols-12 brutal-border-b bg-ink px-5 py-4 text-xs font-bold uppercase tracking-widest text-paper md:px-6"
       style="font-family: var(--font-mono);"
     >
       <div class="col-span-4">ROLE</div>
@@ -41,7 +41,7 @@ const rows = [
     {
       rows.map((row, i) => (
         <div
-          class={`group grid grid-cols-12 items-start gap-2 px-5 py-6 transition-none hover:bg-[--color-ink] hover:text-[--color-paper] md:px-6 md:py-7 ${
+          class={`group grid grid-cols-12 items-start gap-2 px-5 py-6 transition-none hover:bg-ink hover:text-paper md:px-6 md:py-7 ${
             i < rows.length - 1 ? 'brutal-border-b' : ''
           }`}
         >
