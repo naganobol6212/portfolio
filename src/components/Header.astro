@@ -29,7 +29,7 @@ import { NAV, SITE } from '../consts';
         }
       </ul>
 
-      <details class="relative md:hidden">
+      <details class="relative md:hidden" data-mobile-menu>
         <summary class="cursor-pointer list-none border-2 border-ink px-3 py-1.5 text-sm font-bold" aria-label="メニュー">
           MENU
         </summary>
@@ -53,3 +53,18 @@ import { NAV, SITE } from '../consts';
     </nav>
   </div>
 </header>
+
+<script>
+  const menu = document.querySelector<HTMLDetailsElement>('[data-mobile-menu]');
+
+  menu?.addEventListener('click', (event) => {
+    if ((event.target as Element).closest('a')) menu.open = false;
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !menu?.open) return;
+    // 閉じると中のリンクは消えるため、フォーカスをボタンへ戻す
+    if (menu.contains(document.activeElement)) menu.querySelector('summary')?.focus();
+    menu.open = false;
+  });
+</script>
